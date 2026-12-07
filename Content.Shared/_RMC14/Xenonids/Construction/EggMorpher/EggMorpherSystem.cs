@@ -130,7 +130,7 @@ public sealed partial class EggMorpherSystem : EntitySystem
         var user = args.User;
         var used = args.Used;
 
-        if (!HasComp<XenoParasiteComponent||XenoEggComponent>(used))
+        if (!HasComp<XenoParasiteComponent>(used))
         {
             _popup.PopupEntity(Loc.GetString("rmc-xeno-construction-egg-morpher-attempt-insert-non-parasite"), eggMorpher, user);
             return;
